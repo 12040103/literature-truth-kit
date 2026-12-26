@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" width="1100" height="280">
+  <rect width="1100" height="280" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="40" y="42" fill="#0f172a" font-family="-apple-system,PingFang SC,sans-serif" font-size="19" font-weight="800">铁律：绝不凭大模型记忆编造一条参考文献 —— 先拉真 DOI 原件，再出 PRISMA 审计报告</text>
+  <rect x="40" y="74" width="190" height="164" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="58" y="106" fill="#1d4ed8" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">Step 1 · 检索式构建</text>
+  <text x="58" y="136" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">OQL / filter+search 双语法</text>
+  <text x="58" y="162" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">自动解析作者/机构/期刊 ID</text>
+  <text x="58" y="188" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">免 API Key 每日免费额度</text>
+
+  <rect x="255" y="74" width="190" height="164" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <text x="273" y="106" fill="#047857" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">Step 2 · 真源拉取</text>
+  <text x="273" y="136" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">Cursor 分页全量抓取</text>
+  <text x="273" y="162" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">DOI 唯一去重与证据分级</text>
+  <text x="273" y="188" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">标注 OA 原文 PDF 直链</text>
+
+  <rect x="470" y="74" width="190" height="164" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+  <text x="488" y="106" fill="#b45309" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">Step 3 · PRISMA 审计</text>
+  <text x="488" y="136" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">完整记录检出/去重/筛除数</text>
+  <text x="488" y="162" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">严格不编造影响因子/分区</text>
+  <text x="488" y="188" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="12.8">每条结论可回溯至真实 DOI</text>
+
+  <rect x="685" y="74" width="375" height="164" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2"/>
+  <text x="705" y="106" fill="#6d28d9" font-family="-apple-system,PingFang SC,sans-serif" font-size="15" font-weight="800">Step 4 · 一键导出科研交付包</text>
+  <text x="705" y="136" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">✅ EndNote / Zotero 直导文件（.ris / .bib / .csv）</text>
+  <text x="705" y="164" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">✅ 三种标准参考文献表（GB/T 7714 / APA / Nature）</text>
+  <text x="705" y="192" fill="#334155" font-family="-apple-system,PingFang SC,sans-serif" font-size="13">✅ 十节循证检索审计报告（Markdown + 交互 HTML）</text>
+</svg>
